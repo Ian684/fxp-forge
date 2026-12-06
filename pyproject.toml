@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fxp-forge"
+version = "0.1.0"
+description = "Zero-dependency FPGA fixed-point (Qm.n) quantization analyzer, bit-width sweeper, and Verilog LUT/ROM generator"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+fxp-forge = "fxp_forge.cli:main"
